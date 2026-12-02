@@ -78,3 +78,10 @@ Listas de exercícios de FUV disponibilizadas pelo GradMat: [cursos.ufabc.edu.br
 *No evil stands time. As the pendulum swings, the sinful become sinless*
 
 *Euler needed a tailor. Naturally, he logged into his computer.*
+
+*In meinem Taufnamen wohnen Ehre und Frieden,*<br>
+*im Zunamen ein Haus, doch keins, das Menschen mieten.*<br>
+*Mein Herr fing mit Spiegeln Sonnenglut im Brennpunkt ein*<br>
+*und schmolz zu weißem Gold den Ton, den Stein.*<br>
+*Ein zweites Haus, das der Kranken, auf Französisch, ruft mich auch;*<br>
+*ein Dritter teilt mit mir den Winkel: drei aus eins, ein alter Traum.*

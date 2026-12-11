@@ -28,8 +28,8 @@ Derivadas. Interpretação geométrica e taxa de variação. Regras de derivaç�
 ### Avaliação
 
 - **Prova 1 (P1):** 21/10/2026 — [solução](../../assets/pdf/fuv/solucao_p1.pdf) · notas: [diurno](../../assets/pdf/fuv/notas_P1_diurno.pdf) · [noturno](../../assets/pdf/fuv/notas_P1_noturno.pdf)
-- **Prova 2 (P2):** 04/12/2026 — [simulado (com soluções)](../../assets/pdf/fuv/simulado_p2.pdf) · [solução](../../assets/pdf/fuv/solucao_p2.pdf)
-- **Vista de prova / prova substitutiva:** 09/12/2026
+- **Prova 2 (P2):** 04/12/2026 — [simulado (com soluções)](../../assets/pdf/fuv/simulado_p2.pdf) · [solução](../../assets/pdf/fuv/solucao_p2.pdf) · notas: [diurno](../../assets/pdf/fuv/notas_P2_diurno.pdf) · [noturno](../../assets/pdf/fuv/notas_P2_noturno.pdf)
+- **Vista de prova / prova substitutiva:** 09/12/2026 — notas da substitutiva: [diurno](../../assets/pdf/fuv/notas_sub_diurno.pdf) · [noturno](../../assets/pdf/fuv/notas_sub_noturno.pdf)
 - **Prova de recuperação:** 16/12/2026
 
 ### Atendimento docente
